@@ -1,8 +1,8 @@
 class Mycelium < Formula
   desc "Context Lifecycle TUI for AI coding-agent sessions"
   homepage "https://github.com/krapie/mycelium"
-  url "https://registry.npmjs.org/@kevinprk/mycelium/-/mycelium-0.6.0.tgz"
-  sha256 "a3669b5cc40e16025f8784aa7a3cea277fe0eb975638dac16352ca9fda86dee3"
+  url "https://registry.npmjs.org/@kevinprk/mycelium/-/mycelium-0.7.0.tgz"
+  sha256 "a4cfcbb10e06a969a6a958f4af8bbe53956df49b7c4a36e116acc9dd1604e5ab"
   license "MIT"
 
   depends_on "node"
